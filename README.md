@@ -56,24 +56,16 @@ Mechatronics Engineering student at **UNEXPO** focused on the intersection of **
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
 ---
-
 ### GitHub Stats
-
-<div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=Samsc45&show_icons=true&bg_color=0d1117&title_color=58A6FF&icon_color=39D353&text_color=c9d1d9&border_color=21262d" alt="Samuel's GitHub Stats" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Samsc45&layout=compact&bg_color=0d1117&title_color=58A6FF&text_color=c9d1d9&border_color=21262d" alt="Top Languages" />
-</div>
 
 <div align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Samsc45&background=0d1117&border=21262d&stroke=21262d&ring=39D353&fire=58A6FF&currStreakNum=c9d1d9&sideNums=c9d1d9&currStreakLabel=58A6FF&sideLabels=58A6FF&dates=8b949e" alt="GitHub Streak" />
 </div>
 
----
-
-### Contribution Snake
-
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Samsc45/Samsc45/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Samsc45&bg_color=0d1117&color=58A6FF&line=39D353&point=c9d1d9&area=true&area_color=39D353&hide_border=true" alt="Activity Graph" />
 </div>
+
+
 
 
