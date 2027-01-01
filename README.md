@@ -18,11 +18,14 @@
 
 ### About Me
 
-Mechatronics Engineering student at **UNEXPO** focused on the intersection of **digital hardware design, bare-metal embedded firmware, and industrial automation**. I enjoy building systems from the ground up-from Verilog modules on FPGAs and custom microcontroller interfaces to PLC/SCADA architectures.
+### About Me
 
-- **Currently working on:** Industrial flow-station automation & 3D digital twin (undergraduate thesis) and an ESP32-based AC mains voltage & waveform quality monitor.
-- **Experience:** Engineering Intern in Automation, Informatics & Telecommunications (AIT), working with industrial control, IT/networking infrastructure, and power electronics troubleshooting.
-- **Interests:** Digital design (FPGA/HDL), low-level firmware (bare-metal C/C++), instrumentation, and SCADA/IIoT integration.
+Mechatronics Engineering student at **UNEXPO** bridging **digital hardware design**, **embedded firmware**, and **industrial automation**. I like building systems from the ground up—whether that means writing Verilog modules for FPGAs, designing custom microcontroller tools, or architecting PLC/SCADA networks.
+
+- **Thesis:** Industrial flow-station automation integrated with a real-time 3D digital twin.
+- **Experience:** Engineering Intern in Automation, Informatics & Telecommunications (AIT), hands-on with industrial control systems, networking infrastructure, and power electronics troubleshooting.
+- **Focus Areas:** FPGA/HDL digital design, bare-metal C/C++, custom instrumentation, and SCADA/IIoT architectures.
+
 
 ---
 
