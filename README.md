@@ -1,6 +1,7 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Samsc45/Samsc45/main/banner.gif" width="480" alt="ASCII Oscilloscope" />
+  <img src="https://raw.githubusercontent.com/Samsc45/Samsc45/main/banner.gif" width="800" height="220" alt="ASCII Oscilloscope" />
 </div>
+
 
 
 <div align="center">
