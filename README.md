@@ -1,6 +1,7 @@
 <div align="center">
-  <img src="./banner.gif" width="640" alt="ASCII Oscilloscope" />
+  <img src="https://raw.githubusercontent.com/Samsc45/Samsc45/main/banner.gif" width="480" alt="ASCII Oscilloscope" />
 </div>
+
 
 <div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=800&lines=Hi%2C+I'm+Samuel+Cordero;Mechatronics+Engineering+Student;FPGA+%7C+Embedded+Systems+%7C+Industrial+Automation" alt="Typing SVG" />
