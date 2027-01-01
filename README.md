@@ -23,12 +23,12 @@ Mechatronics Engineering student at **UNEXPO** focused on the intersection of **
 ### Tech Stack & Hardware
 
 **HDL & Embedded Platforms**  
-![Verilog](https://img.shields.io/badge/Verilog-00599C?style=flat-square&logo=intel&logoColor=white)
-![VHDL](https://img.shields.io/badge/VHDL-5C2D91?style=flat-square&logoColor=white)
-![Xilinx Spartan-6](https://img.shields.io/badge/FPGA_Spartan--6-E01F27?style=flat-square&logo=amd&logoColor=white)
+![Verilog](https://img.shields.io/badge/Verilog-00599C?style=flat-square)
+![VHDL](https://img.shields.io/badge/VHDL-5C2D91?style=flat-square)
+![Xilinx Spartan-6](https://img.shields.io/badge/Xilinx_Spartan--6-E01F27?style=flat-square)
 ![STM32](https://img.shields.io/badge/STM32-03234B?style=flat-square&logo=stmicroelectronics&logoColor=white)
 ![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white)
-![PIC18](https://img.shields.io/badge/PIC18-EE1C25?style=flat-square&logoColor=white)
+![PIC18](https://img.shields.io/badge/PIC18-EE1C25?style=flat-square)
 ![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white)
 
 **Programming Languages**  
@@ -37,16 +37,17 @@ Mechatronics Engineering student at **UNEXPO** focused on the intersection of **
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 
 **Industrial Automation & IIoT**  
-![Siemens TIA Portal](https://img.shields.io/badge/Siemens_S7--1200_%2F_TIA_Portal-009999?style=flat-square&logoColor=white)
-![Rockwell](https://img.shields.io/badge/RSLogix_5000_%2F_FactoryTalk-CD163F?style=flat-square&logoColor=white)
-![SCADA](https://img.shields.io/badge/SCADA_%2F_Modbus_TCP-2C3E50?style=flat-square&logoColor=white)
+![Siemens TIA Portal](https://img.shields.io/badge/S7--1200_%2F_TIA_Portal-009999?style=flat-square&logo=siemens&logoColor=white)
+![Rockwell](https://img.shields.io/badge/RSLogix_5000_%2F_FactoryTalk-CD163F?style=flat-square)
+![SCADA](https://img.shields.io/badge/SCADA_%2F_Modbus_TCP-2C3E50?style=flat-square)
 ![Node-RED](https://img.shields.io/badge/Node--RED-8F0000?style=flat-square&logo=nodered&logoColor=white)
 ![MQTT](https://img.shields.io/badge/MQTT-660066?style=flat-square&logo=eclipse-mosquitto&logoColor=white)
-![ThingsBoard](https://img.shields.io/badge/ThingsBoard-305680?style=flat-square&logoColor=white)
+![ThingsBoard](https://img.shields.io/badge/ThingsBoard-305680?style=flat-square)
 
 **Tools & Design**  
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![OpenSCAD](https://img.shields.io/badge/OpenSCAD-F9D72C?style=flat-square&logo=openscad&logoColor=black)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+
 
 
